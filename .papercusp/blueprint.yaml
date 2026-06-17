@@ -1,0 +1,13 @@
+id: shared-hive-test
+extends: coding
+knobs:
+  harnessKind: coding
+  fromRepo:
+    toolchains: []
+    packageManager: null
+    monorepo: false
+    frontend: false
+    isGitRepo: true
+    testCommandSource: null
+    testCommandVerified: null
+    harvestedDocs: []
