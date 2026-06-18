@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "papercusp": {
+      "type": "http",
+      "url": "http://localhost:3070/api/mcp?harness=shared-hive-test&workspace=papercusp-workspace&role=planner&run=1781749045-planner&spawn=ab38c091-dcea-449e-b041-397214318033&client=role-6d81585c-bb36-4e04-a2f8-4d9ded4ab533&exp=1781835445&sig=VsC753pYYT_DFnj0D8wLj5tqjTOnwqU-GMQXPtqnTuY"
+    }
+  }
+}
