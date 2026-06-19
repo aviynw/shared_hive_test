@@ -1,0 +1,10 @@
+{
+  "targetUsd": 45000,
+  "lineItems": [
+    { "category": "venue",    "label": "Plenary + 2 breakout rooms, 3 days",      "amountUsd": 12000 },
+    { "category": "travel",   "label": "30 round-trip flights (SFO/JFK/AUS hubs)", "amountUsd": 14500 },
+    { "category": "lodging",  "label": "30 rooms x 3 nights, walking distance",    "amountUsd": 11250 },
+    { "category": "catering", "label": "3 group dinners + daytime snacks",         "amountUsd": 6000 },
+    { "category": "activity", "label": "Half-day team activity",                   "amountUsd": 2400 }
+  ]
+}

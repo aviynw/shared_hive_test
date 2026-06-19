@@ -1,0 +1,13 @@
+{
+  "name": "offsite-budget",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CLI to roll up the Papercusp 2026 offsite budget vs the $45k target.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
